@@ -1,0 +1,1604 @@
+<!doctype html>
+<html class="no-js" lang="zh-CN" data-content_root="./">
+  <head><meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="索引" href="genindex.html" /><link rel="search" title="搜索" href="search.html" /><link rel="prev" title="fluentAPP&amp; E:/ANSYSAPP/APP/python3.8.9/python.exe e:/ANSYSAPP/APP/run_tst.py documentation" href="index.html" />
+
+    <!-- Generated with Sphinx 8.1.3 and Furo 2025.07.19 -->
+        <title>&lt;no title&gt; - BearingSealSim 2.0.0 文档</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=25af2a20" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #2b2b2b;
+  --color-code-foreground: #f8f8f2;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #2b2b2b;
+  --color-code-foreground: #f8f8f2;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
+<label class="overlay sidebar-overlay" for="__navigation">
+  <div class="visually-hidden">Hide navigation sidebar</div>
+</label>
+<label class="overlay toc-overlay" for="__toc">
+  <div class="visually-hidden">Hide table of contents sidebar</div>
+</label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <div class="visually-hidden">Toggle site navigation sidebar</div>
+        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="index.html"><div class="brand">BearingSealSim 2.0.0 文档</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle">
+          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <div class="visually-hidden">Toggle table of contents sidebar</div>
+        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+  
+  <span class="sidebar-brand-text">BearingSealSim 2.0.0 文档</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="搜索" name="q" aria-label="搜索">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">MainApplication</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#query.DictData"><code class="docutils literal notranslate"><span class="pre">DictData</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#query.ExperimentData"><code class="docutils literal notranslate"><span class="pre">ExperimentData</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#query.QueryWindow"><code class="docutils literal notranslate"><span class="pre">QueryWindow</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#cal.CalWindow"><code class="docutils literal notranslate"><span class="pre">CalWindow</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#rebianxing.RBXDictData"><code class="docutils literal notranslate"><span class="pre">RBXDictData</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#rebianxing.RBXExperimentData"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#rebianxing.RBXWindow"><code class="docutils literal notranslate"><span class="pre">RBXWindow</span></code></a></li>
+<li class="toctree-l1"><a class="reference internal" href="#minganxing.Minganxing_window"><code class="docutils literal notranslate"><span class="pre">Minganxing_window</span></code></a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="_sources/api.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle">
+              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <div class="visually-hidden">Toggle table of contents sidebar</div>
+            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <dl class="py class" id="module-run">
+<dt class="sig sig-object py" id="run.MainApplication">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">run.</span></span><span class="sig-name descname"><span class="pre">MainApplication</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">master</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/run.html#MainApplication"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#run.MainApplication" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>主应用程序窗口</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="run.MainApplication.on_closing">
+<span class="sig-name descname"><span class="pre">on_closing</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/run.html#MainApplication.on_closing"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#run.MainApplication.on_closing" title="Link to this definition">¶</a></dt>
+<dd><p>主窗口关闭时清理任务</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class" id="module-query">
+<dt class="sig sig-object py" id="query.DictData">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">query.</span></span><span class="sig-name descname"><span class="pre">DictData</span></span><a class="reference internal" href="_modules/query.html#DictData"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.DictData" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>存储不同框架下的参数选项字典。</p>
+<p>该类包含四个类属性，每个属性都是一个字典，字典的键是参数名称，
+值是该参数可能的取值元组。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.DictData.rh_dict">
+<span class="sig-name descname"><span class="pre">rh_dict</span></span><a class="headerlink" href="#query.DictData.rh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵滑油端参数选项。
+包含键：压力、转速、织构、节流环间隙、喷淋管径、喷淋角度、喷淋管数。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.DictData.rr_dict">
+<span class="sig-name descname"><span class="pre">rr_dict</span></span><a class="headerlink" href="#query.DictData.rr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵燃油端参数选项。
+包含键：压力、转速、织构、出口直径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.DictData.jh_dict">
+<span class="sig-name descname"><span class="pre">jh_dict</span></span><a class="headerlink" href="#query.DictData.jh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵滑油端参数选项。
+包含键：转速、压力、入口管径、织构、喷淋角度。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.DictData.jr_dict">
+<span class="sig-name descname"><span class="pre">jr_dict</span></span><a class="headerlink" href="#query.DictData.jr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵燃油端参数选项。
+包含键：转速、流速、织构、进口管径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.DictData.index_for_get">
+<em class="property"><span class="pre">classmethod</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">index_for_get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#DictData.index_for_get"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.DictData.index_for_get" title="Link to this definition">¶</a></dt>
+<dd><p>根据框架索引获取对应的参数字典。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引，取值范围为0-3。
+0: 增压泵滑油端
+1: 增压泵燃油端
+2: 加力泵滑油端
+3: 加力泵燃油端</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p>对应框架的参数选项字典。</p>
+</dd>
+<dt class="field-odd">返回类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ValueError</strong> -- 当输入的框架索引不在有效范围内时抛出。</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id0">
+<span class="sig-name descname"><span class="pre">jh_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'入口管径':</span> <span class="pre">('0.7mm',</span> <span class="pre">'0.8mm'),</span> <span class="pre">'压力':</span> <span class="pre">('0.25MPa',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.35MPa'),</span> <span class="pre">'喷淋角度':</span> <span class="pre">('14.5°',</span> <span class="pre">'11.5°',</span> <span class="pre">'17.5°'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'激光脸(改)'),</span> <span class="pre">'转速':</span> <span class="pre">('18835rpm',</span> <span class="pre">'21255rpm',</span> <span class="pre">'22600rpm',</span> <span class="pre">'23950rpm',</span> <span class="pre">'25560rpm',</span> <span class="pre">'26906rpm')}</span></em><a class="headerlink" href="#id0" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id1">
+<span class="sig-name descname"><span class="pre">jr_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'流速':</span> <span class="pre">('41.4m/s',</span> <span class="pre">'49.89m/s'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'新槽型'),</span> <span class="pre">'转速':</span> <span class="pre">('18835rpm',</span> <span class="pre">'21255rpm',</span> <span class="pre">'22600rpm',</span> <span class="pre">'23950rpm',</span> <span class="pre">'25560rpm',</span> <span class="pre">'26906rpm'),</span> <span class="pre">'进口管径':</span> <span class="pre">('1mm',</span> <span class="pre">'1.5mm')}</span></em><a class="headerlink" href="#id1" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id2">
+<span class="sig-name descname"><span class="pre">rh_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'压力':</span> <span class="pre">('0.1MPa',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.5MPa'),</span> <span class="pre">'喷淋管径':</span> <span class="pre">('0.5mm',</span> <span class="pre">'0.6mm',</span> <span class="pre">'0.7mm'),</span> <span class="pre">'喷淋管数':</span> <span class="pre">('1',</span> <span class="pre">'2'),</span> <span class="pre">'喷淋角度':</span> <span class="pre">('38°',</span> <span class="pre">'35°',</span> <span class="pre">'41°'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'激光脸'),</span> <span class="pre">'节流环间隙':</span> <span class="pre">('无节流环',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.3mm'),</span> <span class="pre">'转速':</span> <span class="pre">('6630rpm',</span> <span class="pre">'8565rpm',</span> <span class="pre">'9210rpm')}</span></em><a class="headerlink" href="#id2" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id3">
+<span class="sig-name descname"><span class="pre">rr_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'出口直径':</span> <span class="pre">('2mm',</span> <span class="pre">'3mm'),</span> <span class="pre">'压力':</span> <span class="pre">('0.1MPa',</span> <span class="pre">'0.2MPa',</span> <span class="pre">'0.3MPa'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'人字槽',</span> <span class="pre">'螺旋槽'),</span> <span class="pre">'转速':</span> <span class="pre">('6630rpm',</span> <span class="pre">'8565rpm',</span> <span class="pre">'9210rpm')}</span></em><a class="headerlink" href="#id3" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="query.ExperimentData">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">query.</span></span><span class="sig-name descname"><span class="pre">ExperimentData</span></span><a class="reference internal" href="_modules/query.html#ExperimentData"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.ExperimentData" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>存储不同实验条件下的实验数据标识符。</p>
+<p>该类包含四个类属性，每个属性都是一个字典，字典的键是参数组合的元组，
+值是对应的实验数据标识符(ID)。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.ExperimentData.rhdata">
+<span class="sig-name descname"><span class="pre">rhdata</span></span><a class="headerlink" href="#query.ExperimentData.rhdata" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵滑油端实验数据映射。
+键的元组顺序: (压力, 转速, 织构, 节流环间隙, 喷淋管径, 喷淋角度, 喷淋管数)
+值: 实验数据标识符(ID)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.ExperimentData.rrdata">
+<span class="sig-name descname"><span class="pre">rrdata</span></span><a class="headerlink" href="#query.ExperimentData.rrdata" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵燃油端实验数据映射。
+键的元组顺序: (压力, 转速, 织构, 出口直径)
+值: 实验数据标识符(ID)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.ExperimentData.jhdata">
+<span class="sig-name descname"><span class="pre">jhdata</span></span><a class="headerlink" href="#query.ExperimentData.jhdata" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵滑油端实验数据映射。
+键的元组顺序: (转速, 压力, 入口管径, 织构, 喷淋角度)
+值: 实验数据标识符(ID)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.ExperimentData.jrdata">
+<span class="sig-name descname"><span class="pre">jrdata</span></span><a class="headerlink" href="#query.ExperimentData.jrdata" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵燃油端实验数据映射。
+键的元组顺序: (转速, 流速, 织构, 进口管径)
+值: 实验数据标识符(ID)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.ExperimentData.get_value">
+<em class="property"><span class="pre">classmethod</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">i</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#ExperimentData.get_value"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.ExperimentData.get_value" title="Link to this definition">¶</a></dt>
+<dd><p>根据参数组合和实验类型获取对应的实验数据标识符。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>params</strong> (<em>tuple</em>) -- 参数组合元组，顺序必须与对应实验类型的参数顺序一致。</p></li>
+<li><p><strong>i</strong> (<em>int</em>) -- 实验类型索引，取值范围为0-3。
+0: 增压泵滑油端
+1: 增压泵燃油端
+2: 加力泵滑油端
+3: 加力泵燃油端</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><dl class="simple">
+<dt>如果找到对应的参数组合，返回实验数据标识符(ID)；</dt><dd><p>如果未找到，返回字符串'id not found'。</p>
+</dd>
+</dl>
+</p>
+</dd>
+<dt class="field-odd">返回类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int or str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id4">
+<span class="sig-name descname"><span class="pre">jhdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">1,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">19,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">37,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">13,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">31,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">49,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">7,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">25,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">43,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">2,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">20,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">38,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">14,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">32,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">50,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">8,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">26,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">44,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">3,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">21,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">39,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">15,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">33,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">51,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">9,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">27,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">45,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">4,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">22,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">40,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">16,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">34,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">52,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">10,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">28,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">46,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">5,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">23,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">41,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">17,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">35,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">53,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">11,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">29,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">47,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">6,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">24,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">42,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'11.5°'):</span> <span class="pre">55,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">56,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'17.5°'):</span> <span class="pre">57,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">36,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">54,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">12,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)',</span> <span class="pre">'14.5°'):</span> <span class="pre">30,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构',</span> <span class="pre">'14.5°'):</span> <span class="pre">48}</span></em><a class="headerlink" href="#id4" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id5">
+<span class="sig-name descname"><span class="pre">jrdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('18835rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">13,</span> <span class="pre">('18835rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">1,</span> <span class="pre">('18835rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">19,</span> <span class="pre">('18835rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">7,</span> <span class="pre">('21255rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">14,</span> <span class="pre">('21255rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">2,</span> <span class="pre">('21255rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">20,</span> <span class="pre">('21255rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">8,</span> <span class="pre">('22600rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">15,</span> <span class="pre">('22600rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">3,</span> <span class="pre">('22600rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">21,</span> <span class="pre">('22600rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">9,</span> <span class="pre">('23950rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">16,</span> <span class="pre">('23950rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">4,</span> <span class="pre">('23950rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">22,</span> <span class="pre">('23950rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">10,</span> <span class="pre">('25560rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">17,</span> <span class="pre">('25560rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">5,</span> <span class="pre">('25560rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">23,</span> <span class="pre">('25560rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">11,</span> <span class="pre">('26906rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">18,</span> <span class="pre">('26906rpm',</span> <span class="pre">'41.4m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">6,</span> <span class="pre">('26906rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'新槽型',</span> <span class="pre">'1mm'):</span> <span class="pre">24,</span> <span class="pre">('26906rpm',</span> <span class="pre">'49.89m/s',</span> <span class="pre">'无织构',</span> <span class="pre">'1mm'):</span> <span class="pre">12}</span></em><a class="headerlink" href="#id5" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id6">
+<span class="sig-name descname"><span class="pre">rhdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">19,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">28,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">37,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">1,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">46,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">55,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">10,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">20,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">29,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">38,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">2,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">47,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">56,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">11,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">21,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">30,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">39,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">3,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">48,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">57,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">12,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">22,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">31,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">40,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">4,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">49,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">58,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">13,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">23,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">32,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">41,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">5,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">50,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">59,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">14,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">24,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">33,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">42,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">6,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">51,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">60,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">15,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">25,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">34,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">43,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">7,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">52,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">61,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">16,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">26,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">35,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">44,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">8,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">53,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">62,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">17,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.1mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">27,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.2mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">36,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'0.3mm',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">45,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'35°',</span> <span class="pre">'1'):</span> <span class="pre">64,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">9,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'2'):</span> <span class="pre">66,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'3'):</span> <span class="pre">67,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'41°',</span> <span class="pre">'1'):</span> <span class="pre">65,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.6mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">54,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.7mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">63,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'激光脸',</span> <span class="pre">'无节流环',</span> <span class="pre">'0.5mm',</span> <span class="pre">'38°',</span> <span class="pre">'1'):</span> <span class="pre">18}</span></em><a class="headerlink" href="#id6" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id7">
+<span class="sig-name descname"><span class="pre">rrdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">4,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">1,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm'):</span> <span class="pre">10,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">7,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">5,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">2,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm'):</span> <span class="pre">11,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">8,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">6,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">3,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm'):</span> <span class="pre">12,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">9}</span></em><a class="headerlink" href="#id7" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="query.QueryWindow">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">query.</span></span><span class="sig-name descname"><span class="pre">QueryWindow</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">master</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#QueryWindow"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.QueryWindow" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>查询窗口类，用于显示和查询机械密封装置的仿真结果。</p>
+<p>该类负责创建和管理查询窗口，包含四个不同的查询框架，每个框架对应
+不同类型的机械密封装置参数查询。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.QueryWindow.master">
+<span class="sig-name descname"><span class="pre">master</span></span><a class="headerlink" href="#query.QueryWindow.master" title="Link to this definition">¶</a></dt>
+<dd><p>父窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.QueryWindow.subwindow">
+<span class="sig-name descname"><span class="pre">subwindow</span></span><a class="headerlink" href="#query.QueryWindow.subwindow" title="Link to this definition">¶</a></dt>
+<dd><p>查询子窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.QueryWindow.images">
+<span class="sig-name descname"><span class="pre">images</span></span><a class="headerlink" href="#query.QueryWindow.images" title="Link to this definition">¶</a></dt>
+<dd><p>存储图片引用的字典，避免垃圾回收。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="query.QueryWindow.combo_vars">
+<span class="sig-name descname"><span class="pre">combo_vars</span></span><a class="headerlink" href="#query.QueryWindow.combo_vars" title="Link to this definition">¶</a></dt>
+<dd><p>存储下拉框变量的字典。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.QueryWindow.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#QueryWindow.close"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.QueryWindow.close" title="Link to this definition">¶</a></dt>
+<dd><p>安全关闭窗口。</p>
+<p>销毁所有子控件并清除相关引用。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.QueryWindow.create_widgets">
+<span class="sig-name descname"><span class="pre">create_widgets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#QueryWindow.create_widgets"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.QueryWindow.create_widgets" title="Link to this definition">¶</a></dt>
+<dd><p>创建查询窗口中的组件。</p>
+<p>包括标题图片、四个查询框架（每个框架包含参数下拉框和查询按钮）
+以及底部图片。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.QueryWindow.get_result">
+<span class="sig-name descname"><span class="pre">get_result</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#QueryWindow.get_result"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.QueryWindow.get_result" title="Link to this definition">¶</a></dt>
+<dd><p>获取指定框架中下拉框的值并调用对应的处理函数。</p>
+<p>根据用户选择的参数组合，查找对应的实验结果，并在找到结果时显示
+相关的云图图像。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> -- 框架索引，取值范围为0-3，对应不同的机械密封装置类型。</p>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>显示警告对话框当参数组合不存在或结果未录入时。</strong> -- </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="query.QueryWindow.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/query.html#QueryWindow.open"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#query.QueryWindow.open" title="Link to this definition">¶</a></dt>
+<dd><p>打开查询窗口。</p>
+<p>如果窗口已存在则前置显示，否则创建新的查询窗口。</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class" id="module-cal">
+<dt class="sig sig-object py" id="cal.CalWindow">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">cal.</span></span><span class="sig-name descname"><span class="pre">CalWindow</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">master</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>计算窗口类，用于配置和运行机械密封装置的流体传热仿真计算。</p>
+<p>该类负责创建和管理计算窗口，包含四个不同的计算框架，每个框架对应
+不同类型的机械密封装置参数配置，以及文件计算功能。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.master">
+<span class="sig-name descname"><span class="pre">master</span></span><a class="headerlink" href="#cal.CalWindow.master" title="Link to this definition">¶</a></dt>
+<dd><p>父窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.subwindow">
+<span class="sig-name descname"><span class="pre">subwindow</span></span><a class="headerlink" href="#cal.CalWindow.subwindow" title="Link to this definition">¶</a></dt>
+<dd><p>计算子窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.images">
+<span class="sig-name descname"><span class="pre">images</span></span><a class="headerlink" href="#cal.CalWindow.images" title="Link to this definition">¶</a></dt>
+<dd><p>存储图片引用的字典，避免垃圾回收。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.combo_vars">
+<span class="sig-name descname"><span class="pre">combo_vars</span></span><a class="headerlink" href="#cal.CalWindow.combo_vars" title="Link to this definition">¶</a></dt>
+<dd><p>存储下拉框变量的字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.entries">
+<span class="sig-name descname"><span class="pre">entries</span></span><a class="headerlink" href="#cal.CalWindow.entries" title="Link to this definition">¶</a></dt>
+<dd><p>存储输入框变量的字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.fluent_path">
+<span class="sig-name descname"><span class="pre">fluent_path</span></span><a class="headerlink" href="#cal.CalWindow.fluent_path" title="Link to this definition">¶</a></dt>
+<dd><p>Fluent软件的可执行文件路径。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.parentPath">
+<span class="sig-name descname"><span class="pre">parentPath</span></span><a class="headerlink" href="#cal.CalWindow.parentPath" title="Link to this definition">¶</a></dt>
+<dd><p>项目父目录路径。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.title">
+<span class="sig-name descname"><span class="pre">title</span></span><a class="headerlink" href="#cal.CalWindow.title" title="Link to this definition">¶</a></dt>
+<dd><p>四个模型框架的标题列表。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.rh_dict">
+<span class="sig-name descname"><span class="pre">rh_dict</span></span><a class="headerlink" href="#cal.CalWindow.rh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵滑油端参数选项字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.rr_dict">
+<span class="sig-name descname"><span class="pre">rr_dict</span></span><a class="headerlink" href="#cal.CalWindow.rr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵燃油端参数选项字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.jh_dict">
+<span class="sig-name descname"><span class="pre">jh_dict</span></span><a class="headerlink" href="#cal.CalWindow.jh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵滑油端参数选项字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.jr_dict">
+<span class="sig-name descname"><span class="pre">jr_dict</span></span><a class="headerlink" href="#cal.CalWindow.jr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵燃油端参数选项字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.ddict">
+<span class="sig-name descname"><span class="pre">ddict</span></span><a class="headerlink" href="#cal.CalWindow.ddict" title="Link to this definition">¶</a></dt>
+<dd><p>所有参数选项字典的列表。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.rhmodel">
+<span class="sig-name descname"><span class="pre">rhmodel</span></span><a class="headerlink" href="#cal.CalWindow.rhmodel" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵滑油端模型映射字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.rrmodel">
+<span class="sig-name descname"><span class="pre">rrmodel</span></span><a class="headerlink" href="#cal.CalWindow.rrmodel" title="Link to this definition">¶</a></dt>
+<dd><p>增压泵燃油端模型映射字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.jhmodel">
+<span class="sig-name descname"><span class="pre">jhmodel</span></span><a class="headerlink" href="#cal.CalWindow.jhmodel" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵滑油端模型映射字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.jrmodel">
+<span class="sig-name descname"><span class="pre">jrmodel</span></span><a class="headerlink" href="#cal.CalWindow.jrmodel" title="Link to this definition">¶</a></dt>
+<dd><p>加力泵燃油端模型映射字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="cal.CalWindow.model_dicts">
+<span class="sig-name descname"><span class="pre">model_dicts</span></span><a class="headerlink" href="#cal.CalWindow.model_dicts" title="Link to this definition">¶</a></dt>
+<dd><p>所有模型映射字典的列表。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.close"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.close" title="Link to this definition">¶</a></dt>
+<dd><p>安全关闭窗口。</p>
+<p>销毁所有子控件并清除相关引用。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.create_file_calculator_ui">
+<span class="sig-name descname"><span class="pre">create_file_calculator_ui</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.create_file_calculator_ui"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.create_file_calculator_ui" title="Link to this definition">¶</a></dt>
+<dd><p>创建文件计算部分的UI。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame</strong> -- 父框架对象。</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p>包含所有输入组件变量的列表。</p>
+</dd>
+<dt class="field-odd">返回类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.create_widgets">
+<span class="sig-name descname"><span class="pre">create_widgets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.create_widgets"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.create_widgets" title="Link to this definition">¶</a></dt>
+<dd><p>创建计算窗口中的组件。</p>
+<p>包括标题图片、四个计算框架（每个框架包含参数输入控件和计算按钮）
+以及文件计算框架。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.open"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.open" title="Link to this definition">¶</a></dt>
+<dd><p>打开计算窗口。</p>
+<p>如果窗口已存在则前置显示，否则创建新的计算窗口。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.run_file_calculation">
+<span class="sig-name descname"><span class="pre">run_file_calculation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">components</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.run_file_calculation"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.run_file_calculation" title="Link to this definition">¶</a></dt>
+<dd><p>运行文件计算。</p>
+<p>根据用户选择的CAS文件和配置的参数，启动Fluent进行计算。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>label</strong> -- 显示文件路径的标签对象。</p></li>
+<li><p><strong>components</strong> -- 包含所有输入组件变量的列表。</p></li>
+</ul>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>显示警告对话框当未选择CAS文件时。</strong> -- </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.run_model_calculation">
+<span class="sig-name descname"><span class="pre">run_model_calculation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.run_model_calculation"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.run_model_calculation" title="Link to this definition">¶</a></dt>
+<dd><p>运行模型计算。</p>
+<p>根据用户选择的参数组合，查找对应的模型文件，并启动Fluent进行计算。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> -- 框架索引，取值范围为0-3，对应不同的机械密封装置类型。</p>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>显示警告对话框当参数组合不存在或模型文件不存在时。</strong> -- </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="cal.CalWindow.selectPath">
+<span class="sig-name descname"><span class="pre">selectPath</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/cal.html#CalWindow.selectPath"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#cal.CalWindow.selectPath" title="Link to this definition">¶</a></dt>
+<dd><p>选择文件路径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>label</strong> -- 用于显示文件路径的标签对象。</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class" id="module-rebianxing">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rebianxing.</span></span><span class="sig-name descname"><span class="pre">RBXDictData</span></span><a class="reference internal" href="_modules/rebianxing.html#RBXDictData"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXDictData" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>热变形参数选项数据存储类。</p>
+<p>该类包含四种不同框架下的参数选项字典，每个字典的键为参数名称，
+值为该参数对应的可选值元组。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData.rh_dict">
+<span class="sig-name descname"><span class="pre">rh_dict</span></span><a class="headerlink" href="#rebianxing.RBXDictData.rh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>RH类型参数选项，包含压力、转速等参数的可选值。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData.rr_dict">
+<span class="sig-name descname"><span class="pre">rr_dict</span></span><a class="headerlink" href="#rebianxing.RBXDictData.rr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>RR类型参数选项，包含压力、转速等参数的可选值。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData.jh_dict">
+<span class="sig-name descname"><span class="pre">jh_dict</span></span><a class="headerlink" href="#rebianxing.RBXDictData.jh_dict" title="Link to this definition">¶</a></dt>
+<dd><p>JH类型参数选项，包含转速、压力等参数的可选值。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData.jr_dict">
+<span class="sig-name descname"><span class="pre">jr_dict</span></span><a class="headerlink" href="#rebianxing.RBXDictData.jr_dict" title="Link to this definition">¶</a></dt>
+<dd><p>JR类型参数选项，包含转速、流速等参数的可选值。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXDictData.get_dict">
+<em class="property"><span class="pre">classmethod</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXDictData.get_dict"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXDictData.get_dict" title="Link to this definition">¶</a></dt>
+<dd><p>根据框架索引获取对应的参数字典。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引号，取值范围为0-3，分别对应：
+0: rh_dict
+1: rr_dict
+2: jh_dict
+3: jr_dict</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p>对应框架索引的参数选项字典。</p>
+</dd>
+<dt class="field-odd">返回类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ValueError</strong> -- 当输入的frame_index不在0-3范围内时抛出。</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id8">
+<span class="sig-name descname"><span class="pre">jh_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'入口管径':</span> <span class="pre">('0.7mm',</span> <span class="pre">'0.8mm'),</span> <span class="pre">'压力':</span> <span class="pre">('0.25MPa',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.35MPa'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'),</span> <span class="pre">'转速':</span> <span class="pre">('18835rpm',</span> <span class="pre">'21255rpm',</span> <span class="pre">'22600rpm',</span> <span class="pre">'23950rpm',</span> <span class="pre">'25560rpm',</span> <span class="pre">'26906rpm')}</span></em><a class="headerlink" href="#id8" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id9">
+<span class="sig-name descname"><span class="pre">jr_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'流速':</span> <span class="pre">('41.4m/s',</span> <span class="pre">'49.89m/s'),</span> <span class="pre">'织构，进口管径':</span> <span class="pre">('无织构，1mm',</span> <span class="pre">'新槽型，1mm'),</span> <span class="pre">'转速':</span> <span class="pre">('18835rpm',</span> <span class="pre">'21255rpm',</span> <span class="pre">'22600rpm',</span> <span class="pre">'23950rpm',</span> <span class="pre">'25560rpm',</span> <span class="pre">'26906rpm')}</span></em><a class="headerlink" href="#id9" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id10">
+<span class="sig-name descname"><span class="pre">rh_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'压力':</span> <span class="pre">('0.1MPa',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.5MPa'),</span> <span class="pre">'节流环间隙\n喷淋管径':</span> <span class="pre">('无，0.6mm',</span> <span class="pre">'0.5mm，0.5mm',</span> <span class="pre">'1mm，0.5mm'),</span> <span class="pre">'转速':</span> <span class="pre">('6630rpm',</span> <span class="pre">'8565rpm',</span> <span class="pre">'9210rpm')}</span></em><a class="headerlink" href="#id10" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id11">
+<span class="sig-name descname"><span class="pre">rr_dict</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'出口直径':</span> <span class="pre">('2mm',</span> <span class="pre">'3mm(仅无织构)'),</span> <span class="pre">'压力':</span> <span class="pre">('0.1MPa',</span> <span class="pre">'0.2MPa',</span> <span class="pre">'0.3MPa'),</span> <span class="pre">'织构':</span> <span class="pre">('无织构',</span> <span class="pre">'人字槽',</span> <span class="pre">'螺旋槽'),</span> <span class="pre">'转速':</span> <span class="pre">('6630rpm',</span> <span class="pre">'8565rpm',</span> <span class="pre">'9210rpm')}</span></em><a class="headerlink" href="#id11" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rebianxing.</span></span><span class="sig-name descname"><span class="pre">RBXExperimentData</span></span><a class="reference internal" href="_modules/rebianxing.html#RBXExperimentData"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXExperimentData" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>热变形实验数据存储类。</p>
+<p>该类包含四种不同框架下的实验数据字典，每个字典的键为参数组合的元组，
+值为对应的实验ID编号。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData.rhdata">
+<span class="sig-name descname"><span class="pre">rhdata</span></span><a class="headerlink" href="#rebianxing.RBXExperimentData.rhdata" title="Link to this definition">¶</a></dt>
+<dd><p>RH类型实验数据，键为(压力, 转速, 节流环间隙, 喷淋管径)元组，
+值为实验ID。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData.rrdata">
+<span class="sig-name descname"><span class="pre">rrdata</span></span><a class="headerlink" href="#rebianxing.RBXExperimentData.rrdata" title="Link to this definition">¶</a></dt>
+<dd><p>RR类型实验数据，键为(压力, 转速, 织构, 出口直径)元组，值为实验ID。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData.jhdata">
+<span class="sig-name descname"><span class="pre">jhdata</span></span><a class="headerlink" href="#rebianxing.RBXExperimentData.jhdata" title="Link to this definition">¶</a></dt>
+<dd><p>JH类型实验数据，键为(转速, 压力, 入口管径, 织构, 喷淋角度)元组，值为实验ID。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData.jrdata">
+<span class="sig-name descname"><span class="pre">jrdata</span></span><a class="headerlink" href="#rebianxing.RBXExperimentData.jrdata" title="Link to this definition">¶</a></dt>
+<dd><p>JR类型实验数据，键为(流速, 转速, 织构, 进口管径)元组，值为实验ID。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXExperimentData.get_id">
+<em class="property"><span class="pre">classmethod</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_id</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXExperimentData.get_id"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXExperimentData.get_id" title="Link to this definition">¶</a></dt>
+<dd><p>根据参数组合和框架索引获取对应的实验ID。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>params</strong> (<em>tuple</em>) -- 参数组合元组，格式需与对应框架的数据字典键格式一致。</p></li>
+<li><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引号，取值范围为0-3，分别对应：
+0: rhdata (RH类型)
+1: rrdata (RR类型)
+2: jhdata (JH类型)
+3: jrdata (JR类型)</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p>如果找到对应参数组合，返回实验ID；否则返回字符串'id not found'。</p>
+</dd>
+<dt class="field-odd">返回类型<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int or str</p>
+</dd>
+<dt class="field-even">抛出<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ValueError</strong> -- 当输入的frame_index不在0-3范围内时抛出。</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id12">
+<span class="sig-name descname"><span class="pre">jhdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">1,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">19,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">37,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">13,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">31,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">49,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">7,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">25,</span> <span class="pre">('18835rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">43,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">2,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">20,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">38,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">14,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">32,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">50,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">8,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">26,</span> <span class="pre">('21255rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">44,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">3,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">21,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">39,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">15,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">33,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">51,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">9,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">27,</span> <span class="pre">('22600rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">45,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">4,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">22,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">40,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">16,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">34,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">52,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">10,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">28,</span> <span class="pre">('23950rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">46,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">5,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">23,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">41,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">17,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">35,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">53,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">11,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">29,</span> <span class="pre">('25560rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">47,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">6,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">24,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.25MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">42,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">57,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">36,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.35MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">54,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'无织构'):</span> <span class="pre">12,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.7mm',</span> <span class="pre">'激光脸(改)</span> <span class="pre">(仅0.7mm)'):</span> <span class="pre">30,</span> <span class="pre">('26906rpm',</span> <span class="pre">'0.3MPa',</span> <span class="pre">'0.8mm',</span> <span class="pre">'无织构'):</span> <span class="pre">48}</span></em><a class="headerlink" href="#id12" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id13">
+<span class="sig-name descname"><span class="pre">jrdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('41.4m/s',</span> <span class="pre">'18835rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">13,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'18835rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">1,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'21255rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">14,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'21255rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">2,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'22600rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">15,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'22600rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">3,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'23950rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">16,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'23950rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">4,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'25560rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">17,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'25560rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">5,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'26906rpm',</span> <span class="pre">'新槽型，1mm'):</span> <span class="pre">18,</span> <span class="pre">('41.4m/s',</span> <span class="pre">'26906rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">6,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'18835rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">7,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'21255rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">8,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'22600rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">9,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'23950rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">10,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'25560rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">11,</span> <span class="pre">('49.89m/s',</span> <span class="pre">'26906rpm',</span> <span class="pre">'无织构，1mm'):</span> <span class="pre">12}</span></em><a class="headerlink" href="#id13" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id14">
+<span class="sig-name descname"><span class="pre">rhdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">28,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">37,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">46,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">29,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">38,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">47,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">30,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">39,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">48,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">31,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">40,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">49,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">32,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">41,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">50,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">33,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">42,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">51,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">34,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">43,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">52,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">35,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">44,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">53,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'0.5mm，0.5mm'):</span> <span class="pre">36,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'1mm，0.5mm'):</span> <span class="pre">45,</span> <span class="pre">('0.5MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无节流环，0.6mm'):</span> <span class="pre">54}</span></em><a class="headerlink" href="#id14" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id15">
+<span class="sig-name descname"><span class="pre">rrdata</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">4,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">1,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm(仅无织构)'):</span> <span class="pre">10,</span> <span class="pre">('0.1MPa',</span> <span class="pre">'6630rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">7,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">5,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">2,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm(仅无织构)'):</span> <span class="pre">11,</span> <span class="pre">('0.2MPa',</span> <span class="pre">'8565rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">8,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'人字槽',</span> <span class="pre">'2mm'):</span> <span class="pre">6,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'2mm'):</span> <span class="pre">3,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'无织构',</span> <span class="pre">'3mm(仅无织构)'):</span> <span class="pre">12,</span> <span class="pre">('0.3MPa',</span> <span class="pre">'9210rpm',</span> <span class="pre">'螺旋槽',</span> <span class="pre">'2mm'):</span> <span class="pre">9}</span></em><a class="headerlink" href="#id15" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">rebianxing.</span></span><span class="sig-name descname"><span class="pre">RBXWindow</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">master</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>热变形仿真窗口类。</p>
+<p>该类创建一个包含四个参数框架的热变形仿真窗口，每个框架对应不同类型的仿真参数。
+用户可以选择参数组合并查看对应的热变形仿真结果。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.master">
+<span class="sig-name descname"><span class="pre">master</span></span><a class="headerlink" href="#rebianxing.RBXWindow.master" title="Link to this definition">¶</a></dt>
+<dd><p>父窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.window">
+<span class="sig-name descname"><span class="pre">window</span></span><a class="headerlink" href="#rebianxing.RBXWindow.window" title="Link to this definition">¶</a></dt>
+<dd><p>主窗口对象。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.images">
+<span class="sig-name descname"><span class="pre">images</span></span><a class="headerlink" href="#rebianxing.RBXWindow.images" title="Link to this definition">¶</a></dt>
+<dd><p>存储图片引用的字典。</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.combo_vars">
+<span class="sig-name descname"><span class="pre">combo_vars</span></span><a class="headerlink" href="#rebianxing.RBXWindow.combo_vars" title="Link to this definition">¶</a></dt>
+<dd><p>存储下拉框变量的字典。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.close"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.close" title="Link to this definition">¶</a></dt>
+<dd><p>安全关闭热变形仿真窗口。</p>
+<p>销毁所有子组件，重置下拉菜单变量字典，并释放窗口引用。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.create_frame_content">
+<span class="sig-name descname"><span class="pre">create_frame_content</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.create_frame_content"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.create_frame_content" title="Link to this definition">¶</a></dt>
+<dd><p>为指定框架创建内容。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引号，取值范围为0-3。</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.create_widgets">
+<span class="sig-name descname"><span class="pre">create_widgets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.create_widgets"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.create_widgets" title="Link to this definition">¶</a></dt>
+<dd><p>创建窗口组件。</p>
+<p>创建标题图片、四个参数框架和底部图片。
+如果图片加载失败，则使用文本标签替代。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.get_result">
+<span class="sig-name descname"><span class="pre">get_result</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.get_result"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.get_result" title="Link to this definition">¶</a></dt>
+<dd><p>获取并显示指定框架的结果。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引号，取值范围为0-3。</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.open"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.open" title="Link to this definition">¶</a></dt>
+<dd><p>打开热变形仿真窗口。</p>
+<p>如果窗口已存在，则将其提升到前台并聚焦；否则创建新窗口。
+窗口设置为固定大小1000x600，不可调整大小，并设置关闭协议。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="rebianxing.RBXWindow.show_result_window">
+<span class="sig-name descname"><span class="pre">show_result_window</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">frame_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">id</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filefolder_path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/rebianxing.html#RBXWindow.show_result_window"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#rebianxing.RBXWindow.show_result_window" title="Link to this definition">¶</a></dt>
+<dd><p>显示结果窗口。</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>frame_index</strong> (<em>int</em>) -- 框架索引号，取值范围为0-3。</p></li>
+<li><p><strong>id</strong> -- 实验ID编号。</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class" id="module-minganxing">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">minganxing.</span></span><span class="sig-name descname"><span class="pre">Minganxing_window</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">master</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window" title="Link to this definition">¶</a></dt>
+<dd><p>基类：<code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>敏感性分析窗口类，用于配置模拟参数和材料属性。</p>
+<p>该类创建一个Tkinter窗口界面，用于设置ANSYS Fluent模拟相关的参数，
+包括材料属性、边界条件、解决方案设置等。</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.master">
+<span class="sig-name descname"><span class="pre">master</span></span><a class="headerlink" href="#minganxing.Minganxing_window.master" title="Link to this definition">¶</a></dt>
+<dd><p>主窗口对象。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Tk</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.subwindow">
+<span class="sig-name descname"><span class="pre">subwindow</span></span><a class="headerlink" href="#minganxing.Minganxing_window.subwindow" title="Link to this definition">¶</a></dt>
+<dd><p>子窗口对象，初始为None。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Tk or None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.parentPath">
+<span class="sig-name descname"><span class="pre">parentPath</span></span><a class="headerlink" href="#minganxing.Minganxing_window.parentPath" title="Link to this definition">¶</a></dt>
+<dd><p>父目录的绝对路径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.images">
+<span class="sig-name descname"><span class="pre">images</span></span><a class="headerlink" href="#minganxing.Minganxing_window.images" title="Link to this definition">¶</a></dt>
+<dd><p>存储图像资源的字典。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.combo_vars">
+<span class="sig-name descname"><span class="pre">combo_vars</span></span><a class="headerlink" href="#minganxing.Minganxing_window.combo_vars" title="Link to this definition">¶</a></dt>
+<dd><p>存储下拉菜单变量的字典。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.userDefineToRead">
+<span class="sig-name descname"><span class="pre">userDefineToRead</span></span><a class="headerlink" href="#minganxing.Minganxing_window.userDefineToRead" title="Link to this definition">¶</a></dt>
+<dd><p>用户自定义读取列表。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.properties">
+<span class="sig-name descname"><span class="pre">properties</span></span><a class="headerlink" href="#minganxing.Minganxing_window.properties" title="Link to this definition">¶</a></dt>
+<dd><p>存储属性配置的字典。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.geometry_var">
+<span class="sig-name descname"><span class="pre">geometry_var</span></span><a class="headerlink" href="#minganxing.Minganxing_window.geometry_var" title="Link to this definition">¶</a></dt>
+<dd><p>几何参数变量。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.iteration_var">
+<span class="sig-name descname"><span class="pre">iteration_var</span></span><a class="headerlink" href="#minganxing.Minganxing_window.iteration_var" title="Link to this definition">¶</a></dt>
+<dd><p>迭代次数变量。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.spaceclaim_path">
+<span class="sig-name descname"><span class="pre">spaceclaim_path</span></span><a class="headerlink" href="#minganxing.Minganxing_window.spaceclaim_path" title="Link to this definition">¶</a></dt>
+<dd><p>SpaceClaim软件路径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.fluent_path">
+<span class="sig-name descname"><span class="pre">fluent_path</span></span><a class="headerlink" href="#minganxing.Minganxing_window.fluent_path" title="Link to this definition">¶</a></dt>
+<dd><p>Fluent软件路径。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.property_configs">
+<span class="sig-name descname"><span class="pre">property_configs</span></span><a class="headerlink" href="#minganxing.Minganxing_window.property_configs" title="Link to this definition">¶</a></dt>
+<dd><p>属性配置列表。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.label_configs">
+<span class="sig-name descname"><span class="pre">label_configs</span></span><a class="headerlink" href="#minganxing.Minganxing_window.label_configs" title="Link to this definition">¶</a></dt>
+<dd><p>标签配置列表。</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.close"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.close" title="Link to this definition">¶</a></dt>
+<dd><p>安全关闭敏感性分析窗口。</p>
+<p>销毁所有子组件，重置下拉菜单变量字典，并释放窗口引用。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.create_widgets">
+<span class="sig-name descname"><span class="pre">create_widgets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.create_widgets"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.create_widgets" title="Link to this definition">¶</a></dt>
+<dd><p>创建并布局敏感性分析窗口的所有UI组件。</p>
+<p>该方法负责创建窗口中的所有控件，包括标题图片、下拉菜单、输入框、
+标签、按钮等，并按照网格布局进行排列。</p>
+<dl class="simple">
+<dt>步骤:</dt><dd><ol class="arabic simple">
+<li><p>设置窗口标题图片</p></li>
+<li><p>创建基本模型选择控件</p></li>
+<li><p>添加几何参数输入框</p></li>
+<li><p>创建功能按钮</p></li>
+<li><p>创建三个参数框架</p></li>
+<li><p>批量创建标题标签</p></li>
+<li><p>为每个属性创建输入控件</p></li>
+<li><p>添加计算按钮和迭代次数输入</p></li>
+</ol>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.generateGeometry">
+<span class="sig-name descname"><span class="pre">generateGeometry</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.generateGeometry"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.generateGeometry" title="Link to this definition">¶</a></dt>
+<dd><p>生成几何模型并处理相关文件。</p>
+<p>根据用户选择的模型类型，设置相应的文件路径和参数，修改几何尺寸，
+保存文件，并通过SpaceClaim进行后续处理。</p>
+<p>步骤包括：
+1. 获取基础模型选择和几何参数值
+2. 根据模型类型设置对应的文件路径和参数
+3. 通过SolidWorks API打开模型并修改指定尺寸
+4. 保存修改后的模型和装配体
+5. 启动SpaceClaim进行模型处理</p>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>显示错误对话框</strong> -- 当未选择有效模型类型时弹出错误提示</p>
+</dd>
+</dl>
+<p class="rubric">备注</p>
+<p>此函数依赖于外部应用程序(SolidWorks和SpaceClaim)和特定文件结构</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.getVariablesAndRunSolution">
+<span class="sig-name descname"><span class="pre">getVariablesAndRunSolution</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.getVariablesAndRunSolution"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.getVariablesAndRunSolution" title="Link to this definition">¶</a></dt>
+<dd><p>获取配置变量并启动Fluent求解过程。</p>
+<p>本方法执行以下操作：
+1. 从UI变量读取基础模型选择和迭代次数
+2. 获取并显示所有当前属性值
+3. 根据选择的基础模型修改日志文件
+4. 使用适当的日志文件启动Fluent求解器</p>
+<p>方法支持四种不同的泵配置类型：
+- 燃油泵增压滑油端
+- 燃油增压泵燃油端
+- 加力燃油泵滑油端
+- 加力燃油泵燃油端</p>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>FileNotFoundError</strong> -- 当指定的日志文件路径不存在时抛出</p></li>
+<li><p><strong>ValueError</strong> -- 当选择了无法识别的基础模型时抛出</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.get_property_values">
+<span class="sig-name descname"><span class="pre">get_property_values</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.get_property_values"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.get_property_values" title="Link to this definition">¶</a></dt>
+<dd><p>获取当前对象所有属性的值。</p>
+<p>通过遍历properties字典中的所有变量，获取其当前值并返回。</p>
+<dl class="field-list simple">
+<dt class="field-odd">返回<span class="colon">:</span></dt>
+<dd class="field-odd"><p>包含所有属性名称和对应当前值的字典，格式为{属性名: 属性值}</p>
+</dd>
+<dt class="field-even">返回类型<span class="colon">:</span></dt>
+<dd class="field-even"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.modifyJlhyParameterToJournal">
+<span class="sig-name descname"><span class="pre">modifyJlhyParameterToJournal</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.modifyJlhyParameterToJournal"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.modifyJlhyParameterToJournal" title="Link to this definition">¶</a></dt>
+<dd><p>替换journal文件中的仿真参数。</p>
+<p>本函数读取Fluent journal模板文件，并根据GUI中的属性设置和用户输入，
+动态替换journal文件中的多个仿真参数，包括：
+- 网格文件路径
+- 迭代次数设置
+- 物理模型参数（VOF表面张力、能量方程）
+- 材料属性（燃油、cr18、m298k）
+- 边界条件（f-wall、z-wall、outlet、inlet）
+- 动画设置（记录间隔、存储目录）</p>
+<dl class="simple">
+<dt>异常处理：</dt><dd><p>捕获并处理文件操作可能引发的异常，通过GUI显示错误信息。</p>
+</dd>
+</dl>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>IOError</strong> -- 当journal文件无法读取或写入时引发</p></li>
+<li><p><strong>Exception</strong> -- 其他未预期的异常</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.modifyJlryParameterToJournal">
+<span class="sig-name descname"><span class="pre">modifyJlryParameterToJournal</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.modifyJlryParameterToJournal"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.modifyJlryParameterToJournal" title="Link to this definition">¶</a></dt>
+<dd><p>替换journal文件中的仿真参数。</p>
+<p>本函数读取Fluent journal模板文件，并根据GUI中的属性设置和用户输入，
+动态替换journal文件中的多个仿真参数，包括：
+- 网格文件路径
+- 迭代次数设置
+- 物理模型参数（VOF表面张力、能量方程）
+- 材料属性（燃油、cr18、m298k）
+- 边界条件（f-wall、z-wall、outlet、inlet）
+- 动画设置（记录间隔、存储目录）</p>
+<dl class="simple">
+<dt>异常处理：</dt><dd><p>捕获并处理文件操作可能引发的异常，通过GUI显示错误信息。</p>
+</dd>
+</dl>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>IOError</strong> -- 当journal文件无法读取或写入时引发</p></li>
+<li><p><strong>Exception</strong> -- 其他未预期的异常</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.modifyZyhyParameterToJournal">
+<span class="sig-name descname"><span class="pre">modifyZyhyParameterToJournal</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.modifyZyhyParameterToJournal"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.modifyZyhyParameterToJournal" title="Link to this definition">¶</a></dt>
+<dd><p>替换journal文件中的仿真参数。</p>
+<p>本函数读取Fluent journal模板文件，并根据GUI中的属性设置和用户输入，
+动态替换journal文件中的多个仿真参数，包括：
+- 网格文件路径
+- 迭代次数设置
+- 物理模型参数（VOF表面张力、能量方程）
+- 材料属性（燃油、cr18、m298k）
+- 边界条件（f-wall、z-wall、outlet、inlet）
+- 动画设置（记录间隔、存储目录）</p>
+<dl class="simple">
+<dt>异常处理：</dt><dd><p>捕获并处理文件操作可能引发的异常，通过GUI显示错误信息。</p>
+</dd>
+</dl>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>IOError</strong> -- 当journal文件无法读取或写入时引发</p></li>
+<li><p><strong>Exception</strong> -- 其他未预期的异常</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.modifyZyryParameterToJournal">
+<span class="sig-name descname"><span class="pre">modifyZyryParameterToJournal</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.modifyZyryParameterToJournal"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.modifyZyryParameterToJournal" title="Link to this definition">¶</a></dt>
+<dd><p>替换journal文件中的仿真参数。</p>
+<p>本函数读取Fluent journal模板文件，并根据GUI中的属性设置和用户输入，
+动态替换journal文件中的多个仿真参数，包括：
+- 网格文件路径
+- 迭代次数设置
+- 物理模型参数（VOF表面张力、能量方程）
+- 材料属性（燃油、cr18、m298k）
+- 边界条件（f-wall、z-wall、outlet、inlet）
+- 动画设置（记录间隔、存储目录）</p>
+<dl class="simple">
+<dt>异常处理：</dt><dd><p>捕获并处理文件操作可能引发的异常，通过GUI显示错误信息。</p>
+</dd>
+</dl>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>IOError</strong> -- 当journal文件无法读取或写入时引发</p></li>
+<li><p><strong>Exception</strong> -- 其他未预期的异常</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.open">
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.open"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.open" title="Link to this definition">¶</a></dt>
+<dd><p>打开敏感性分析查询窗口。</p>
+<p>如果窗口已存在，则将其提升到前台并聚焦；否则创建新窗口。
+窗口设置为固定大小1000x550，不可调整大小，并设置关闭协议。</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="minganxing.Minganxing_window.runMeshJournal">
+<span class="sig-name descname"><span class="pre">runMeshJournal</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/minganxing.html#Minganxing_window.runMeshJournal"><span class="viewcode-link"><span class="pre">[源代码]</span></span></a><a class="headerlink" href="#minganxing.Minganxing_window.runMeshJournal" title="Link to this definition">¶</a></dt>
+<dd><p>运行网格生成脚本并启动Fluent网格生成过程。</p>
+<p>根据用户选择的基本模型类型，配置对应的journal文件和SpaceClaim文档路径，
+修改journal文件中的模型路径，然后启动Fluent Meshing进行网格生成。</p>
+<dl class="field-list simple">
+<dt class="field-odd">抛出<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>FileNotFoundError</strong> -- 如果指定的journal文件或SCDOC文件不存在</p></li>
+<li><p><strong>Exception</strong> -- 如果journal文件修改或Fluent启动过程中出现错误</p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>需要实例中包含以下属性：
+- self.userDefineToRead: 用户定义的模型选择列表
+- self.parentPath: 项目根目录路径
+- self.fluent_path: Fluent可执行文件路径</p>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          <a class="prev-page" href="index.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Home</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2025, zxzhang
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">MainApplication</span></code></a><ul>
+<li><a class="reference internal" href="#run.MainApplication.on_closing"><code class="docutils literal notranslate"><span class="pre">MainApplication.on_closing()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#query.DictData"><code class="docutils literal notranslate"><span class="pre">DictData</span></code></a><ul>
+<li><a class="reference internal" href="#query.DictData.rh_dict"><code class="docutils literal notranslate"><span class="pre">DictData.rh_dict</span></code></a></li>
+<li><a class="reference internal" href="#query.DictData.rr_dict"><code class="docutils literal notranslate"><span class="pre">DictData.rr_dict</span></code></a></li>
+<li><a class="reference internal" href="#query.DictData.jh_dict"><code class="docutils literal notranslate"><span class="pre">DictData.jh_dict</span></code></a></li>
+<li><a class="reference internal" href="#query.DictData.jr_dict"><code class="docutils literal notranslate"><span class="pre">DictData.jr_dict</span></code></a></li>
+<li><a class="reference internal" href="#query.DictData.index_for_get"><code class="docutils literal notranslate"><span class="pre">DictData.index_for_get()</span></code></a></li>
+<li><a class="reference internal" href="#id0"><code class="docutils literal notranslate"><span class="pre">DictData.jh_dict</span></code></a></li>
+<li><a class="reference internal" href="#id1"><code class="docutils literal notranslate"><span class="pre">DictData.jr_dict</span></code></a></li>
+<li><a class="reference internal" href="#id2"><code class="docutils literal notranslate"><span class="pre">DictData.rh_dict</span></code></a></li>
+<li><a class="reference internal" href="#id3"><code class="docutils literal notranslate"><span class="pre">DictData.rr_dict</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#query.ExperimentData"><code class="docutils literal notranslate"><span class="pre">ExperimentData</span></code></a><ul>
+<li><a class="reference internal" href="#query.ExperimentData.rhdata"><code class="docutils literal notranslate"><span class="pre">ExperimentData.rhdata</span></code></a></li>
+<li><a class="reference internal" href="#query.ExperimentData.rrdata"><code class="docutils literal notranslate"><span class="pre">ExperimentData.rrdata</span></code></a></li>
+<li><a class="reference internal" href="#query.ExperimentData.jhdata"><code class="docutils literal notranslate"><span class="pre">ExperimentData.jhdata</span></code></a></li>
+<li><a class="reference internal" href="#query.ExperimentData.jrdata"><code class="docutils literal notranslate"><span class="pre">ExperimentData.jrdata</span></code></a></li>
+<li><a class="reference internal" href="#query.ExperimentData.get_value"><code class="docutils literal notranslate"><span class="pre">ExperimentData.get_value()</span></code></a></li>
+<li><a class="reference internal" href="#id4"><code class="docutils literal notranslate"><span class="pre">ExperimentData.jhdata</span></code></a></li>
+<li><a class="reference internal" href="#id5"><code class="docutils literal notranslate"><span class="pre">ExperimentData.jrdata</span></code></a></li>
+<li><a class="reference internal" href="#id6"><code class="docutils literal notranslate"><span class="pre">ExperimentData.rhdata</span></code></a></li>
+<li><a class="reference internal" href="#id7"><code class="docutils literal notranslate"><span class="pre">ExperimentData.rrdata</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#query.QueryWindow"><code class="docutils literal notranslate"><span class="pre">QueryWindow</span></code></a><ul>
+<li><a class="reference internal" href="#query.QueryWindow.master"><code class="docutils literal notranslate"><span class="pre">QueryWindow.master</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.subwindow"><code class="docutils literal notranslate"><span class="pre">QueryWindow.subwindow</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.images"><code class="docutils literal notranslate"><span class="pre">QueryWindow.images</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.combo_vars"><code class="docutils literal notranslate"><span class="pre">QueryWindow.combo_vars</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.close"><code class="docutils literal notranslate"><span class="pre">QueryWindow.close()</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.create_widgets"><code class="docutils literal notranslate"><span class="pre">QueryWindow.create_widgets()</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.get_result"><code class="docutils literal notranslate"><span class="pre">QueryWindow.get_result()</span></code></a></li>
+<li><a class="reference internal" href="#query.QueryWindow.open"><code class="docutils literal notranslate"><span class="pre">QueryWindow.open()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#cal.CalWindow"><code class="docutils literal notranslate"><span class="pre">CalWindow</span></code></a><ul>
+<li><a class="reference internal" href="#cal.CalWindow.master"><code class="docutils literal notranslate"><span class="pre">CalWindow.master</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.subwindow"><code class="docutils literal notranslate"><span class="pre">CalWindow.subwindow</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.images"><code class="docutils literal notranslate"><span class="pre">CalWindow.images</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.combo_vars"><code class="docutils literal notranslate"><span class="pre">CalWindow.combo_vars</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.entries"><code class="docutils literal notranslate"><span class="pre">CalWindow.entries</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.fluent_path"><code class="docutils literal notranslate"><span class="pre">CalWindow.fluent_path</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.parentPath"><code class="docutils literal notranslate"><span class="pre">CalWindow.parentPath</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.title"><code class="docutils literal notranslate"><span class="pre">CalWindow.title</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.rh_dict"><code class="docutils literal notranslate"><span class="pre">CalWindow.rh_dict</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.rr_dict"><code class="docutils literal notranslate"><span class="pre">CalWindow.rr_dict</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.jh_dict"><code class="docutils literal notranslate"><span class="pre">CalWindow.jh_dict</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.jr_dict"><code class="docutils literal notranslate"><span class="pre">CalWindow.jr_dict</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.ddict"><code class="docutils literal notranslate"><span class="pre">CalWindow.ddict</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.rhmodel"><code class="docutils literal notranslate"><span class="pre">CalWindow.rhmodel</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.rrmodel"><code class="docutils literal notranslate"><span class="pre">CalWindow.rrmodel</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.jhmodel"><code class="docutils literal notranslate"><span class="pre">CalWindow.jhmodel</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.jrmodel"><code class="docutils literal notranslate"><span class="pre">CalWindow.jrmodel</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.model_dicts"><code class="docutils literal notranslate"><span class="pre">CalWindow.model_dicts</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.close"><code class="docutils literal notranslate"><span class="pre">CalWindow.close()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.create_file_calculator_ui"><code class="docutils literal notranslate"><span class="pre">CalWindow.create_file_calculator_ui()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.create_widgets"><code class="docutils literal notranslate"><span class="pre">CalWindow.create_widgets()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.open"><code class="docutils literal notranslate"><span class="pre">CalWindow.open()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.run_file_calculation"><code class="docutils literal notranslate"><span class="pre">CalWindow.run_file_calculation()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.run_model_calculation"><code class="docutils literal notranslate"><span class="pre">CalWindow.run_model_calculation()</span></code></a></li>
+<li><a class="reference internal" href="#cal.CalWindow.selectPath"><code class="docutils literal notranslate"><span class="pre">CalWindow.selectPath()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rebianxing.RBXDictData"><code class="docutils literal notranslate"><span class="pre">RBXDictData</span></code></a><ul>
+<li><a class="reference internal" href="#rebianxing.RBXDictData.rh_dict"><code class="docutils literal notranslate"><span class="pre">RBXDictData.rh_dict</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXDictData.rr_dict"><code class="docutils literal notranslate"><span class="pre">RBXDictData.rr_dict</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXDictData.jh_dict"><code class="docutils literal notranslate"><span class="pre">RBXDictData.jh_dict</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXDictData.jr_dict"><code class="docutils literal notranslate"><span class="pre">RBXDictData.jr_dict</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXDictData.get_dict"><code class="docutils literal notranslate"><span class="pre">RBXDictData.get_dict()</span></code></a></li>
+<li><a class="reference internal" href="#id8"><code class="docutils literal notranslate"><span class="pre">RBXDictData.jh_dict</span></code></a></li>
+<li><a class="reference internal" href="#id9"><code class="docutils literal notranslate"><span class="pre">RBXDictData.jr_dict</span></code></a></li>
+<li><a class="reference internal" href="#id10"><code class="docutils literal notranslate"><span class="pre">RBXDictData.rh_dict</span></code></a></li>
+<li><a class="reference internal" href="#id11"><code class="docutils literal notranslate"><span class="pre">RBXDictData.rr_dict</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData</span></code></a><ul>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData.rhdata"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.rhdata</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData.rrdata"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.rrdata</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData.jhdata"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.jhdata</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData.jrdata"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.jrdata</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXExperimentData.get_id"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.get_id()</span></code></a></li>
+<li><a class="reference internal" href="#id12"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.jhdata</span></code></a></li>
+<li><a class="reference internal" href="#id13"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.jrdata</span></code></a></li>
+<li><a class="reference internal" href="#id14"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.rhdata</span></code></a></li>
+<li><a class="reference internal" href="#id15"><code class="docutils literal notranslate"><span class="pre">RBXExperimentData.rrdata</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow"><code class="docutils literal notranslate"><span class="pre">RBXWindow</span></code></a><ul>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.master"><code class="docutils literal notranslate"><span class="pre">RBXWindow.master</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.window"><code class="docutils literal notranslate"><span class="pre">RBXWindow.window</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.images"><code class="docutils literal notranslate"><span class="pre">RBXWindow.images</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.combo_vars"><code class="docutils literal notranslate"><span class="pre">RBXWindow.combo_vars</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.close"><code class="docutils literal notranslate"><span class="pre">RBXWindow.close()</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.create_frame_content"><code class="docutils literal notranslate"><span class="pre">RBXWindow.create_frame_content()</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.create_widgets"><code class="docutils literal notranslate"><span class="pre">RBXWindow.create_widgets()</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.get_result"><code class="docutils literal notranslate"><span class="pre">RBXWindow.get_result()</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.open"><code class="docutils literal notranslate"><span class="pre">RBXWindow.open()</span></code></a></li>
+<li><a class="reference internal" href="#rebianxing.RBXWindow.show_result_window"><code class="docutils literal notranslate"><span class="pre">RBXWindow.show_result_window()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window"><code class="docutils literal notranslate"><span class="pre">Minganxing_window</span></code></a><ul>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.master"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.master</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.subwindow"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.subwindow</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.parentPath"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.parentPath</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.images"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.images</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.combo_vars"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.combo_vars</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.userDefineToRead"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.userDefineToRead</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.properties"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.properties</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.geometry_var"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.geometry_var</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.iteration_var"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.iteration_var</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.spaceclaim_path"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.spaceclaim_path</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.fluent_path"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.fluent_path</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.property_configs"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.property_configs</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.label_configs"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.label_configs</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.close"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.close()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.create_widgets"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.create_widgets()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.generateGeometry"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.generateGeometry()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.getVariablesAndRunSolution"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.getVariablesAndRunSolution()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.get_property_values"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.get_property_values()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.modifyJlhyParameterToJournal"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.modifyJlhyParameterToJournal()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.modifyJlryParameterToJournal"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.modifyJlryParameterToJournal()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.modifyZyhyParameterToJournal"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.modifyZyhyParameterToJournal()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.modifyZyryParameterToJournal"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.modifyZyryParameterToJournal()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.open"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.open()</span></code></a></li>
+<li><a class="reference internal" href="#minganxing.Minganxing_window.runMeshJournal"><code class="docutils literal notranslate"><span class="pre">Minganxing_window.runMeshJournal()</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="_static/documentation_options.js?v=b15d7ad8"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/translations.js?v=beaddf03"></script>
+    </body>
+</html>
